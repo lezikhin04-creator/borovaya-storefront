@@ -48,7 +48,7 @@ function Promotions() {
   return (
     <section className="promotions container" id="promotions" aria-labelledby="promotions-title">
       <div className="promotions__main">
-        <img className="promotions__hero" src="/media/forest-spring-hero.webp" alt="" fetchPriority="high" />
+        <img className="promotions__hero" src={import.meta.env.BASE_URL + 'media/forest-spring-hero.webp'} alt="" fetchPriority="high" />
         <h1 id="promotions-title">Discover Borovaya water</h1>
         <p>Bottled drinking water for your home, workplace, or school.</p>
         <Link className="button" to="/catalog">Shop water <ArrowRight aria-hidden="true" /></Link>

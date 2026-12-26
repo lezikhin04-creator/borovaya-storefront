@@ -1,7 +1,7 @@
 const layouts = {
-  products: { src: '/media/water-bottles.webp', columns: 3, rows: 2 },
-  audiences: { src: '/media/water-in-use.webp', columns: 3, rows: 1 },
-  editorial: { src: '/media/source-and-bottling.webp', columns: 2, rows: 1 },
+  products: { src: 'media/water-bottles.webp', columns: 3, rows: 2 },
+  audiences: { src: 'media/water-in-use.webp', columns: 3, rows: 1 },
+  editorial: { src: 'media/source-and-bottling.webp', columns: 2, rows: 1 },
 };
 
 const productTiles = {
@@ -24,7 +24,7 @@ export function Photo({ layout, tile, alt = '', className, loading = 'lazy' }) {
 
   return (
     <span className={`photo ${className}`} style={style}>
-      <img className="photo__image" src={src} alt={alt} decoding="async" loading={loading} />
+      <img className="photo__image" src={import.meta.env.BASE_URL + src} alt={alt} decoding="async" loading={loading} />
     </span>
   );
 }
