@@ -2,7 +2,9 @@
 
 An English-language water delivery storefront with product filters, cart, and demo checkout.
 
-[Live demo](https://lezikhin04-creator.github.io/borovaya-storefront/)
+[**Live demo**](https://lezikhin04-creator.github.io/borovaya-storefront/) · [Portfolio](https://lezikhin04-creator.github.io/ai-portfolio/)
+
+[![Borovaya Storefront](docs/preview.jpg)](https://lezikhin04-creator.github.io/borovaya-storefront/)
 
 ## Features
 
